@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "vintage-lyre",
+  "name": "Vintage Lyre",
+  "kind": "pitched",
+  "category": "lyre",
+  "status": "verified",
+  "rows": [
+    {
+      "label": "High",
+      "keys": [
+        {
+          "pitch": 72,
+          "code": "KeyQ"
+        },
+        {
+          "pitch": 73,
+          "code": "KeyW"
+        },
+        {
+          "pitch": 75,
+          "code": "KeyE"
+        },
+        {
+          "pitch": 77,
+          "code": "KeyR"
+        },
+        {
+          "pitch": 79,
+          "code": "KeyT"
+        },
+        {
+          "pitch": 80,
+          "code": "KeyY"
+        },
+        {
+          "pitch": 82,
+          "code": "KeyU"
+        }
+      ]
+    },
+    {
+      "label": "Mid",
+      "keys": [
+        {
+          "pitch": 60,
+          "code": "KeyA"
+        },
+        {
+          "pitch": 62,
+          "code": "KeyS"
+        },
+        {
+          "pitch": 63,
+          "code": "KeyD"
+        },
+        {
+          "pitch": 65,
+          "code": "KeyF"
+        },
+        {
+          "pitch": 67,
+          "code": "KeyG"
+        },
+        {
+          "pitch": 69,
+          "code": "KeyH"
+        },
+        {
+          "pitch": 70,
+          "code": "KeyJ"
+        }
+      ]
+    },
+    {
+      "label": "Low",
+      "keys": [
+        {
+          "pitch": 48,
+          "code": "KeyZ"
+        },
+        {
+          "pitch": 50,
+          "code": "KeyX"
+        },
+        {
+          "pitch": 51,
+          "code": "KeyC"
+        },
+        {
+          "pitch": 53,
+          "code": "KeyV"
+        },
+        {
+          "pitch": 55,
+          "code": "KeyB"
+        },
+        {
+          "pitch": 57,
+          "code": "KeyN"
+        },
+        {
+          "pitch": 58,
+          "code": "KeyM"
+        }
+      ]
+    }
+  ],
+  "timing": {
+    "holdMs": 60,
+    "minRepeatGapMs": 80,
+    "sustain": false
+  }
+}

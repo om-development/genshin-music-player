@@ -1,0 +1,23 @@
+# Phase 0 audit checkouts of upstream repos (GPL/AGPL code must never be committed here)
+.upstreams/
+
+# Build output and dependencies
+node_modules/
+/target/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Tauri generated schemas (from LanceLRQ base .gitignore)
+src-tauri/gen/
+
+# OS / editor / local env
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/*
+!.vscode/extensions.json

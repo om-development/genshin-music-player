@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "festive-drum",
+  "name": "Festive Drum",
+  "kind": "percussion",
+  "category": "drum",
+  "status": "verified",
+  "rows": [
+    {
+      "label": "Drum",
+      "keys": [
+        { "voice": "don", "code": "KeyS" },
+        { "voice": "ka", "code": "KeyA" }
+      ]
+    }
+  ],
+  "timing": { "holdMs": 30, "minRepeatGapMs": 96, "sustain": false },
+  "percussionMap": {
+    "drumNotes": {
+      "35": "don",
+      "36": "don",
+      "37": "ka",
+      "38": "ka",
+      "39": "ka",
+      "40": "ka",
+      "41": "ka",
+      "42": "ka",
+      "43": "ka",
+      "44": "ka",
+      "45": "ka",
+      "46": "ka",
+      "47": "ka",
+      "48": "ka",
+      "49": "ka",
+      "50": "ka",
+      "51": "ka",
+      "52": "ka",
+      "53": "ka",
+      "54": "ka",
+      "55": "ka",
+      "56": "ka",
+      "57": "ka",
+      "58": "ka",
+      "59": "ka",
+      "60": "ka",
+      "61": "ka",
+      "62": "ka",
+      "63": "ka",
+      "64": "ka",
+      "65": "ka",
+      "66": "ka",
+      "67": "ka",
+      "68": "ka",
+      "69": "ka",
+      "70": "ka",
+      "71": "ka",
+      "72": "ka",
+      "73": "ka",
+      "74": "ka",
+      "75": "ka",
+      "76": "ka",
+      "77": "ka",
+      "78": "ka",
+      "79": "ka",
+      "80": "ka",
+      "81": "ka"
+    },
+    "splitPitch": "auto"
+  }
+}

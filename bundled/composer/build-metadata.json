@@ -1,0 +1,15 @@
+{
+  "upstream": "https://github.com/Specy/genshin-music",
+  "commit": "d41f8a703955ba4ed1e1c4450407080bb3ae364f",
+  "version": "v7.15.0",
+  "build": "build:genshin-no-root",
+  "output": "build/genshinMusic",
+  "sha256": "45a3d8ad392feb24dc34c80fa0bfe3765140d7e3abb9f61fcc39b2cf8a7659e3",
+  "commitDate": "2026-10-25T11:14:27+01:00",
+  "analytics": false,
+  "hostedUpdates": false,
+  "serviceWorker": false,
+  "audioToMidi": "Source enabled; rebuild Composer before release (this snapshot was built from the disabled source)",
+  "basicPitchModel": "assets/audio-midi-model.json",
+  "basicPitchWeights": "assets/group1-shard1of1.bin"
+}

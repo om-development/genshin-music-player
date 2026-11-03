@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "juju-drum",
+  "name": "Juju Drum",
+  "kind": "percussion",
+  "category": "drum",
+  "status": "verified",
+  "rows": [
+    {
+      "label": "Top row",
+      "keys": [
+        { "voice": "bass", "label": "B", "code": "KeyQ" },
+        { "voice": "snare", "label": "T", "code": "KeyW" },
+        { "voice": "hi-hat", "label": "S", "code": "KeyI" },
+        { "voice": "triplet", "label": "R", "code": "KeyO" }
+      ]
+    },
+    {
+      "label": "Bottom row",
+      "keys": [
+        { "voice": "bass-2", "label": "B", "code": "KeyA" },
+        { "voice": "snare-2", "label": "T", "code": "KeyS" },
+        { "voice": "hi-hat-2", "label": "S", "code": "KeyK" },
+        { "voice": "triplet-2", "label": "R", "code": "KeyL" }
+      ]
+    }
+  ],
+  "timing": { "holdMs": 30, "minRepeatGapMs": 96, "sustain": false },
+  "percussionMap": {
+    "drumNotes": {
+      "35": "bass",
+      "36": "bass",
+      "37": "snare",
+      "38": "snare",
+      "39": "snare",
+      "40": "snare",
+      "41": "snare",
+      "42": "hi-hat",
+      "43": "snare",
+      "44": "hi-hat",
+      "45": "snare",
+      "46": "hi-hat",
+      "47": "snare",
+      "48": "snare",
+      "49": "triplet",
+      "50": "snare",
+      "51": "triplet",
+      "52": "triplet",
+      "53": "triplet",
+      "54": "hi-hat",
+      "55": "triplet",
+      "56": "hi-hat",
+      "57": "triplet",
+      "58": "hi-hat",
+      "59": "triplet",
+      "60": "snare",
+      "61": "snare",
+      "62": "snare",
+      "63": "snare",
+      "64": "snare",
+      "65": "snare",
+      "66": "snare",
+      "67": "hi-hat",
+      "68": "hi-hat",
+      "69": "hi-hat",
+      "70": "hi-hat",
+      "71": "hi-hat",
+      "72": "hi-hat",
+      "73": "hi-hat",
+      "74": "hi-hat",
+      "75": "hi-hat",
+      "76": "snare",
+      "77": "snare",
+      "78": "snare",
+      "79": "snare",
+      "80": "triplet",
+      "81": "triplet"
+    },
+    "splitPitch": "auto"
+  }
+}
