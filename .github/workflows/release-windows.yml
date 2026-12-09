@@ -13,6 +13,13 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - name: Checkout pinned Composer source
+        uses: actions/checkout@v4
+        with:
+          repository: Specy/genshin-music
+          ref: d41f8a703955ba4ed1e1c4450407080bb3ae364f
+          path: .upstreams/specy
+          persist-credentials: false
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
